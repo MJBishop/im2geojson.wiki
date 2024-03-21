@@ -11,7 +11,7 @@ Welcome to the im2geojson wiki!
             },
             "geometry": {
                 "type": "Point",
-                "coordinates": [-104.98999178409576, 39.74683938093904]
+                "coordinates": [-8.631053, 115.095269]
             }
         },{
             "type": "Feature",
@@ -20,7 +20,7 @@ Welcome to the im2geojson wiki!
             },
             "geometry": {
                 "type": "Point",
-                "coordinates": [-104.98689115047453, 39.747924136466565]
+                "coordinates": [-8.731053, 115.195269]
             }
         }
     ]
