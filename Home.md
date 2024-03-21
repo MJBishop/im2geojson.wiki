@@ -2,7 +2,7 @@ Welcome to the im2geojson wiki!
 
 ```geojson
 {"type":"FeatureCollection","features":[
-{"type":"Feature","properties":{"popupContent":"[[https://[github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png](https://muisephoto.files.wordpress.com/2016/01/uu-dogs-scout-baby-judy-1746.jpg)|alt=octocat]]"},"geometry":{"coordinates":[115.08893786673389,-8.59413537465177],"type":"Point"}},
+{"type":"Feature","properties":{},"geometry":{"coordinates":[115.08893786673389,-8.59413537465177],"type":"Point"}},
 {"type":"Feature","properties":{},"geometry":{"coordinates":[115.07447246853178,-8.584984391158727],"type":"Point"}},
 {"type":"Feature","properties":{},"geometry":{"coordinates":[115.09187717172767,-8.610490756478853],"type":"Point"}},
 {"type":"Feature","properties":{},"geometry":{"coordinates":[115.06670251174847,-8.577762397796064],"type":"Point"}},
